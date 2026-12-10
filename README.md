@@ -119,7 +119,7 @@
 1. A Binary Magic Trick, Angecryption ([article](contents/articles/03-11.pdf), [in issue](contents/issue03.pdf#page=37), [archive.org](https://archive.org/details/pocorgtfo03#page/n36/mode/1up)) by [Ange Albertini](https://twitter.com/@angealbertini), [Jean-Philippe Aumasson](https://twitter.com/@veorq)
 1. A Call for PoC ([article](contents/articles/03-12.pdf), [in issue](contents/issue03.pdf#page=40), [archive.org](https://archive.org/details/pocorgtfo03#page/n39/mode/1up)) by Rt. Revd. Dr.Pastor Manul Laphroaig
 
-<img src=contents/issue03.png width=200px alt="AN ADDRESS to the SECRET SOCIETY of POC &vert;&vert; GTFO concerning THE GOSPEL OF THE WEIRD MACHINES and also THE SMASHING OF IDOLS TO BITS AND BYTES by the Rt. Revd. Dr. PASTOR MANUL LAPHROAIG"/> <img src=contents/issue03.jpg width=300px alt="JPG polyglot"/> <img src=contents/issue03aes(png).png width=250px alt="PNG via AngeCryption"/> <img src=contents/issue03audio.png width=400px alt="AFSK raw audio"/>
+<img src=contents/issue03.png width=200px alt="AN ADDRESS to the SECRET SOCIETY of POC &vert;&vert; GTFO concerning THE GOSPEL OF THE WEIRD MACHINES and also THE SMASHING OF IDOLS TO BITS AND BYTES by the Rt. Revd. Dr. PASTOR MANUL LAPHROAIG"/> <img src=contents/issue03.jpg width=300px alt="JPG polyglot"/> <img src=contents/issue03aes%28png%29.png width=250px alt="PNG via AngeCryption"/> <img src=contents/issue03audio.png width=400px alt="AFSK raw audio"/>
 
 
 ### 0x04
